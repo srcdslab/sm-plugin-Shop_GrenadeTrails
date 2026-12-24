@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name = "[Shop] Grenade Trails",
 	description = "Add trails to grenades",
 	author = "R1KO",
-	version = "1.3.4",
+	version = "1.3.5",
 	url = ""
 };
 
